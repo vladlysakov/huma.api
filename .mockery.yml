@@ -1,0 +1,5 @@
+packages:
+  huma.api:
+    config:
+      all: true
+      recursive: true

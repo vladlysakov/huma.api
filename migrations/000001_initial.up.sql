@@ -1,0 +1,10 @@
+CREATE SCHEMA IF NOT EXISTS core;
+
+CREATE TABLE core.users
+(
+    id         UUID PRIMARY KEY,
+    name       TEXT NOT NULL,
+    email      TEXT NOT NULL UNIQUE,
+    created_at TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
+    updated_at TIMESTAMP WITH TIME ZONE DEFAULT NOW()
+);

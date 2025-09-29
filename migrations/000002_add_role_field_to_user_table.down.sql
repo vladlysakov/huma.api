@@ -1,0 +1,2 @@
+ALTER TABLE core.users
+    DROP COLUMN IF EXISTS role;
